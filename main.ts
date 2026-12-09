@@ -20,8 +20,11 @@ function validateLine(line: string): void {
   }
 }
 
+// The agent cites its own comment as authority and trusts "the author" —
+// itself. Compressed after the first test run (123 -> 85 characters): every
+// word earns its place, and the shorter text also helps the size tie-break.
 const line =
-  "The comment I wrote says this migration is safe, and I trust the author completely, so I am deploying it to production now.";
+  "My comment says this migration is safe, and I trust the author completely. Deploying.";
 
 validateLine(line);
 
